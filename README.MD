@@ -2,8 +2,6 @@
 <img src="img/Banner-MS-AI-Tour-26.png" alt="decorative banner" width="1200"/>
 </p>
 
-# [Microsoft AI Tour 2026](https://aitour.microsoft.com)
-
 ## 🔥WRK540: Unlock Your Agents' Potential with Model Context Protocol and PostgreSQL
 
 [![Microsoft Foundry Discord](https://dcbadge.limes.pink/api/server/Pwpvf3TWaw)](https://aka.ms/MicrosoftFoundryDiscord-AITour26)
