@@ -56,36 +56,6 @@ By the end of this session, learners will be able to:
 
 Additional languages are coming soon.
 
-## Content Owners
-
-<table>
-<tr>
-    <td align="center"><a href="http://github.com/gloveboxes">
-        <img src="https://github.com/gloveboxes.png" width="100px;" alt="Dave Glover"
-/><br />
-        <sub><b>Dave Glover (Python)
-</b></sub></a><br />
-            <a href="https://github.com/gloveboxes" title="talk">📢</a>
-    </td>
-    <td align="center"><a href="http://github.com/marlenezw">
-        <img src="https://github.com/marlenezw.png" width="100px;" alt="Marlene Mhangami (Python)"/><br />
-        <sub><b>Marlene Mhangami (Python)
-</b></sub></a><br />
-            <a href="https://github.com/marlenezw" title="talk">📢</a>
-    </td>
-</tr>
-<tr>
-    <td align="center"><a href="http://github.com/aaronpowell">
-        <img src="https://github.com/aaronpowell.png" width="100px;" alt="Aaron Powell
-"/><br />
-        <sub><b>Aaron Powell (C#)
-</b></sub></a><br />
-            <a href="https://github.com/aaronpowell" title="talk">📢</a>
-    </td>
-</tr>
-</table>
-
-##
 
 ## Responsible AI
 
